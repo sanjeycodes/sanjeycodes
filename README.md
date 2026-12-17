@@ -1,16 +1,59 @@
-## Hi there 👋
+# Hi there, I'm Sanjey! 👋
 
-<!--
-**sanjeycodes/sanjeycodes** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Electronics & Communication Engineering Undergraduate | Aspiring VLSI Engineer
 
-Here are some ideas to get you started:
+🎓 B.Tech in Electronics and Communication Engineering at **SRM Institute of Science and Technology (SRMIST)**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm an ECE undergraduate interested in exploring semiconductor technology, digital system design and hardware development. I enjoy working on practical engineering projects and continuously developing my technical skills.
+
+---
+
+## 🔬 Areas of Interest
+
+- VLSI Design & Semiconductor Technology
+- Digital Electronics and Logic Design
+- RTL Design and Verification
+- ASIC Design and Physical Design
+- Embedded Systems and Microcontrollers
+
+## 💻 Technical Skills
+
+**Hardware Description Languages**
+- Verilog HDL
+
+**Programming**
+- C
+- Embedded C
+
+**EDA & Development Tools**
+- Xilinx ISE
+- Icarus Verilog
+- Yosys
+- OpenROAD
+
+## 🚀 Projects
+
+### VLSI Design & Implementation
+- Digital design and simulation using Verilog HDL.
+- Exploring RTL-to-GDSII ASIC implementation using open-source EDA tools.
+
+### Embedded Systems
+- 8051-based Industrial Motor Health Monitoring and Fault Protection System.
+
+*More projects and documentation will be added as development progresses.*
+
+## 📚 Currently Learning
+
+- Advanced Verilog and RTL Design
+- Semiconductor Device Fundamentals
+- Digital VLSI Design
+- ASIC Design Flow
+- Physical Design Fundamentals
+
+---
+
+## 🤝 Connect With Me
+
+I'm interested in connecting with fellow engineering students, developers and professionals working in VLSI, semiconductor technology and embedded systems.
+
+Thanks for visiting my profile! ⭐
